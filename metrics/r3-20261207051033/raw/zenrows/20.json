@@ -1,0 +1,23 @@
+{
+  "index": 20,
+  "url": "https://vercel.com/docs",
+  "page_type": "docs",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {
+    "X-Request-Credits": "1",
+    "X-Request-Cost": "0.001",
+    "Concurrency-Limit": "5",
+    "Concurrency-Remaining": "4"
+  },
+  "latency_ms": 3344,
+  "raw_bytes": 22346,
+  "response_sha256": "13403d118cf6ffcb7df1dd398e61e502ff0a373f98ae4895af2ee3747aa2c99c",
+  "block_reason": "block_page",
+  "success": false,
+  "markdown_chars": 22323,
+  "markdown_words": 1771,
+  "markdown_tokens": null
+}

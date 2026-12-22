@@ -1,0 +1,23 @@
+{
+  "index": 19,
+  "url": "https://supabase.com/docs",
+  "page_type": "docs",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {
+    "X-Request-Credits": "1",
+    "X-Request-Cost": "0.001",
+    "Concurrency-Limit": "5",
+    "Concurrency-Remaining": "4"
+  },
+  "latency_ms": 4897,
+  "raw_bytes": 16096,
+  "response_sha256": "bdea75af54aa42186d3ccb87ce16e016e449206125115fb5fa04dc06dde72743",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 16093,
+  "markdown_words": 866,
+  "markdown_tokens": 4757
+}

@@ -1,0 +1,18 @@
+{
+  "index": 12,
+  "url": "https://www.datadoghq.com/pricing/",
+  "page_type": "saas",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 14770,
+  "raw_bytes": 396422,
+  "response_sha256": "3473ea47658e44e94470b699fa94debc7bcd042e6ed6047fa3d888f775610ef7",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 387285,
+  "markdown_words": 43339,
+  "markdown_tokens": 87368
+}

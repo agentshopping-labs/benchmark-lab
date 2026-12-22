@@ -1,0 +1,23 @@
+{
+  "index": 16,
+  "url": "https://cloud.google.com/storage/docs/introduction",
+  "page_type": "docs",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {
+    "X-Request-Credits": "1",
+    "X-Request-Cost": "0.001",
+    "Concurrency-Limit": "5",
+    "Concurrency-Remaining": "4"
+  },
+  "latency_ms": 2717,
+  "raw_bytes": 55995,
+  "response_sha256": "fc5eac8809391b8f154c826b26d794498a501a1723d149e002ab5c25548e3c59",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 55901,
+  "markdown_words": 4142,
+  "markdown_tokens": 12474
+}

@@ -1,0 +1,18 @@
+{
+  "index": 20,
+  "url": "https://vercel.com/docs",
+  "page_type": "docs",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 2760,
+  "raw_bytes": 13210,
+  "response_sha256": "89c898b4a81218519dea73aa38fef0819eda0f8a6d90e82804dfad82ae1d7ebb",
+  "block_reason": "block_page",
+  "success": false,
+  "markdown_chars": 10772,
+  "markdown_words": 1184,
+  "markdown_tokens": null
+}

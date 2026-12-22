@@ -1,0 +1,18 @@
+{
+  "index": 1,
+  "url": "https://www.apple.com/iphone/",
+  "page_type": "ecommerce",
+  "anti_bot": true,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 2058,
+  "raw_bytes": 24413,
+  "response_sha256": "0a599138ce31c341829719b9699501ba2b2c2be7c2ae38ae22141f4e608e77b4",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 21425,
+  "markdown_words": 2386,
+  "markdown_tokens": 5585
+}

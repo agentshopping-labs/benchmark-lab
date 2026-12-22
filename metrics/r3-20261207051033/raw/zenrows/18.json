@@ -1,0 +1,23 @@
+{
+  "index": 18,
+  "url": "https://docs.github.com/en/get-started/using-github/hello-world",
+  "page_type": "docs",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {
+    "X-Request-Credits": "1",
+    "X-Request-Cost": "0.001",
+    "Concurrency-Limit": "5",
+    "Concurrency-Remaining": "4"
+  },
+  "latency_ms": 2344,
+  "raw_bytes": 25931,
+  "response_sha256": "6de6d72b235559704f22ce113a779957f3c295de807e03366a29e0aa834b67a9",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 25928,
+  "markdown_words": 2154,
+  "markdown_tokens": 6208
+}

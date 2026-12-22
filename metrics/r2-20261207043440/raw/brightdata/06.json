@@ -1,0 +1,18 @@
+{
+  "index": 6,
+  "url": "https://www.scrapingcourse.com/ecommerce/product/abominable-hoodie/",
+  "page_type": "sandbox",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 6224,
+  "raw_bytes": 4614,
+  "response_sha256": "76f0ca039810040023b3c850e57c85bacc460750bc6fb5ed7c11e38dcfee41fb",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 4426,
+  "markdown_words": 271,
+  "markdown_tokens": 1270
+}

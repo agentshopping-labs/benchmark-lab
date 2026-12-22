@@ -1,0 +1,23 @@
+{
+  "index": 14,
+  "url": "https://www.mongodb.com/pricing",
+  "page_type": "saas",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {
+    "X-Request-Credits": "1",
+    "X-Request-Cost": "0.001",
+    "Concurrency-Limit": "5",
+    "Concurrency-Remaining": "4"
+  },
+  "latency_ms": 3332,
+  "raw_bytes": 40648,
+  "response_sha256": "55f2eba7eb1df2561cf96b0217f6cc83753b3e9a1b85ff3b310c14a1a0bd9964",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 40539,
+  "markdown_words": 3799,
+  "markdown_tokens": 10085
+}

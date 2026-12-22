@@ -1,0 +1,18 @@
+{
+  "index": 11,
+  "url": "https://openai.com/api/pricing/",
+  "page_type": "saas",
+  "anti_bot": true,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 1591,
+  "raw_bytes": 13148,
+  "response_sha256": "677c0bb425c6188b8b77d56f6eaf8a276abb07b06a8e828782c2af5cb1b0396b",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 10263,
+  "markdown_words": 1286,
+  "markdown_tokens": 2738
+}

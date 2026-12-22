@@ -1,0 +1,18 @@
+{
+  "index": 8,
+  "url": "https://www.etsy.com/c/jewelry",
+  "page_type": "ecommerce",
+  "anti_bot": true,
+  "status": 202,
+  "error_class": "http_error",
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 61476,
+  "raw_bytes": 378,
+  "response_sha256": null,
+  "block_reason": null,
+  "success": false,
+  "markdown_chars": 0,
+  "markdown_words": 0,
+  "markdown_tokens": null
+}

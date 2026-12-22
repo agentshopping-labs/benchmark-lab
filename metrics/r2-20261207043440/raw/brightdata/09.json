@@ -1,0 +1,18 @@
+{
+  "index": 9,
+  "url": "https://stripe.com/pricing",
+  "page_type": "saas",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 13301,
+  "raw_bytes": 70731,
+  "response_sha256": "407d490d7661234737779a82da8d5c3549d54f2a7716faf80ec0c9b40e8013e0",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 68467,
+  "markdown_words": 7068,
+  "markdown_tokens": 18242
+}

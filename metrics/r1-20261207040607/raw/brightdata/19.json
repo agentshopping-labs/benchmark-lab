@@ -1,0 +1,18 @@
+{
+  "index": 19,
+  "url": "https://supabase.com/docs",
+  "page_type": "docs",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 20849,
+  "raw_bytes": 13195,
+  "response_sha256": "d06b78f2431b5ebb23e3b308b8002f2ee5bd1f455b2bd64c5bc2b19b5686f6ca",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 12912,
+  "markdown_words": 771,
+  "markdown_tokens": 3849
+}

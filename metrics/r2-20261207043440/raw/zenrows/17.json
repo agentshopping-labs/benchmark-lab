@@ -1,0 +1,23 @@
+{
+  "index": 17,
+  "url": "https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction",
+  "page_type": "docs",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {
+    "X-Request-Credits": "10",
+    "X-Request-Cost": "0.01",
+    "Concurrency-Limit": "5",
+    "Concurrency-Remaining": "4"
+  },
+  "latency_ms": 3348,
+  "raw_bytes": 33507,
+  "response_sha256": "d9b6524a2e175a98fd3006b39fa05eb71e3193110919c6363329fb1c5daf627c",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 33506,
+  "markdown_words": 3959,
+  "markdown_tokens": 6733
+}

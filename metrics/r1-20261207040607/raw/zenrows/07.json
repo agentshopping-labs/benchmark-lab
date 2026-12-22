@@ -1,0 +1,21 @@
+{
+  "index": 7,
+  "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+  "page_type": "sandbox",
+  "anti_bot": false,
+  "status": 400,
+  "error_class": "http_error",
+  "retry_after": null,
+  "captured_headers": {
+    "X-Request-Credits": "0",
+    "X-Request-Cost": "0"
+  },
+  "latency_ms": 2399,
+  "raw_bytes": 295,
+  "response_sha256": "6f5b8164b28325c2121bd245cbcdad9d2236be1a771453e03321e54c48069d94",
+  "block_reason": null,
+  "success": false,
+  "markdown_chars": 295,
+  "markdown_words": 28,
+  "markdown_tokens": null
+}

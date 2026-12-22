@@ -1,0 +1,23 @@
+{
+  "index": 5,
+  "url": "https://www.amazon.com/best-sellers-electronics/zgbs/electronics",
+  "page_type": "ecommerce",
+  "anti_bot": true,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {
+    "X-Request-Credits": "25",
+    "X-Request-Cost": "0.025",
+    "Concurrency-Limit": "5",
+    "Concurrency-Remaining": "4"
+  },
+  "latency_ms": 8533,
+  "raw_bytes": 42339,
+  "response_sha256": "fac5a94fc9373d1204b7270a069d278355d7cb67aaca17ae7dd5afa506f3acae",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 42262,
+  "markdown_words": 2362,
+  "markdown_tokens": 14332
+}

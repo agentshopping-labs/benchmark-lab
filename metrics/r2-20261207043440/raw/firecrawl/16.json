@@ -1,0 +1,18 @@
+{
+  "index": 16,
+  "url": "https://cloud.google.com/storage/docs/introduction",
+  "page_type": "docs",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 1986,
+  "raw_bytes": 28718,
+  "response_sha256": "55743dce21988b9fcf819af08085cd80f1e47de2e6f4832f56652482e5f28be7",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 26347,
+  "markdown_words": 2460,
+  "markdown_tokens": 5760
+}

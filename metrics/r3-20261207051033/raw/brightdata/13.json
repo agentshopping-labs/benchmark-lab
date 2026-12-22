@@ -1,0 +1,18 @@
+{
+  "index": 13,
+  "url": "https://www.atlassian.com/software/jira/pricing",
+  "page_type": "saas",
+  "anti_bot": true,
+  "status": 202,
+  "error_class": "http_error",
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 61419,
+  "raw_bytes": 377,
+  "response_sha256": null,
+  "block_reason": null,
+  "success": false,
+  "markdown_chars": 0,
+  "markdown_words": 0,
+  "markdown_tokens": null
+}

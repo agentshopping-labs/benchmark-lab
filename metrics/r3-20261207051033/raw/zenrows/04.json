@@ -1,0 +1,21 @@
+{
+  "index": 4,
+  "url": "https://www.homedepot.com/p/304658562",
+  "page_type": "ecommerce",
+  "anti_bot": true,
+  "status": 404,
+  "error_class": "http_error",
+  "retry_after": null,
+  "captured_headers": {
+    "X-Request-Credits": "25",
+    "X-Request-Cost": "0.025"
+  },
+  "latency_ms": 20891,
+  "raw_bytes": 265,
+  "response_sha256": "5970f2558851b601f81fa8f3442faa2d330451d44f9a78661ad17b3ba4ea2867",
+  "block_reason": null,
+  "success": false,
+  "markdown_chars": 265,
+  "markdown_words": 23,
+  "markdown_tokens": null
+}

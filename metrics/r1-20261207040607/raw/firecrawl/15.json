@@ -1,0 +1,18 @@
+{
+  "index": 15,
+  "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/",
+  "page_type": "docs",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 3882,
+  "raw_bytes": 58206,
+  "response_sha256": "34d53ac5694d97c41127d3ab2750dff38f01d613f111d831cafb55d867e3a744",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 55043,
+  "markdown_words": 6730,
+  "markdown_tokens": 12694
+}

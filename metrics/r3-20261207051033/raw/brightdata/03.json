@@ -1,0 +1,18 @@
+{
+  "index": 3,
+  "url": "https://www.bestbuy.com/site/sony-wh-1000xm5-wireless-noise-canceling-over-the-ear-headphones-black/6505772.p",
+  "page_type": "ecommerce",
+  "anti_bot": true,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 36435,
+  "raw_bytes": 4640,
+  "response_sha256": "86ca011767f93ee24cf864a97f67f941f440c63c8a6027ef3166eb167beeab74",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 4375,
+  "markdown_words": 495,
+  "markdown_tokens": 1193
+}

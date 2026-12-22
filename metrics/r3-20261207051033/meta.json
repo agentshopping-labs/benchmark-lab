@@ -1,0 +1,19 @@
+{
+  "run_id": "r3-20261207051033",
+  "started": "2026-12-07T05:10:33Z",
+  "round": "r3",
+  "dry_run": false,
+  "tokenizer": {
+    "name": "tiktoken",
+    "encoding": "cl100k_base",
+    "backfilled_from_local_markdown": true
+  },
+  "providers": [
+    "firecrawl",
+    "zenrows",
+    "brightdata"
+  ],
+  "page_count": 20,
+  "delay_seconds": 2.0,
+  "timeout_seconds": 120.0
+}

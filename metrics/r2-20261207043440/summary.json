@@ -1,0 +1,109 @@
+{
+  "run_id": "r2-20261207043440",
+  "finished": "2026-12-07T04:46:57Z",
+  "summaries": {
+    "firecrawl": {
+      "calls": 20,
+      "successes": 18,
+      "success_rate": 0.9,
+      "failure_classes": {
+        "success": 18,
+        "block_page": 2
+      },
+      "latency_ms": {
+        "p50": 1744,
+        "p95": 3213,
+        "min": 1142,
+        "max": 3801
+      },
+      "markdown_tokens": {
+        "min": 342,
+        "max": 84976,
+        "mean": 10896.83,
+        "null_count": 2
+      },
+      "markdown_chars": {
+        "min": 29,
+        "max": 372048,
+        "mean": 40080.25,
+        "null_count": 0
+      },
+      "markdown_words": {
+        "min": 8,
+        "max": 41507,
+        "mean": 4235.1,
+        "null_count": 0
+      }
+    },
+    "zenrows": {
+      "calls": 20,
+      "successes": 17,
+      "success_rate": 0.85,
+      "failure_classes": {
+        "success": 17,
+        "http_error": 2,
+        "block_page": 1
+      },
+      "latency_ms": {
+        "p50": 2998,
+        "p95": 23836,
+        "min": 1558,
+        "max": 68433
+      },
+      "markdown_tokens": {
+        "min": 743,
+        "max": 92101,
+        "mean": 15102.59,
+        "null_count": 3
+      },
+      "markdown_chars": {
+        "min": 265,
+        "max": 397774,
+        "mean": 51857.85,
+        "null_count": 0
+      },
+      "markdown_words": {
+        "min": 23,
+        "max": 43893,
+        "mean": 5275.0,
+        "null_count": 0
+      }
+    },
+    "brightdata": {
+      "calls": 20,
+      "successes": 15,
+      "success_rate": 0.75,
+      "failure_classes": {
+        "success": 15,
+        "parse_error": 2,
+        "http_error": 1,
+        "empty": 1,
+        "block_page": 1
+      },
+      "latency_ms": {
+        "p50": 8447,
+        "p95": 44670,
+        "min": 3442,
+        "max": 61113
+      },
+      "markdown_tokens": {
+        "min": 476,
+        "max": 87368,
+        "mean": 13248.33,
+        "null_count": 5
+      },
+      "markdown_chars": {
+        "min": 0,
+        "max": 387285,
+        "mean": 41655.7,
+        "null_count": 0
+      },
+      "markdown_words": {
+        "min": 0,
+        "max": 43339,
+        "mean": 4541.65,
+        "null_count": 0
+      }
+    }
+  }
+}

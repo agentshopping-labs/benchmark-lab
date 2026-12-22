@@ -1,0 +1,18 @@
+{
+  "index": 14,
+  "url": "https://www.mongodb.com/pricing",
+  "page_type": "saas",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 1423,
+  "raw_bytes": 27003,
+  "response_sha256": "a04e6e1c2a6b0065cbb0cc078a34709cd458c342b6d535aa400937fffa180ee1",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 24752,
+  "markdown_words": 2521,
+  "markdown_tokens": 5986
+}

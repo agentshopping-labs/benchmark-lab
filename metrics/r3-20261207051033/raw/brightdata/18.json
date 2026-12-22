@@ -1,0 +1,18 @@
+{
+  "index": 18,
+  "url": "https://docs.github.com/en/get-started/using-github/hello-world",
+  "page_type": "docs",
+  "anti_bot": false,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {},
+  "latency_ms": 17614,
+  "raw_bytes": 23481,
+  "response_sha256": "e8f2c7c4397327c7a5223fdfe3a6017f935fe8ce4db71331ca5cbf82c566e19e",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 23038,
+  "markdown_words": 2148,
+  "markdown_tokens": 5675
+}

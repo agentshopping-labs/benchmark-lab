@@ -1,0 +1,23 @@
+{
+  "index": 2,
+  "url": "https://www.ikea.com/us/en/p/kallax-shelf-unit-white-80275887/",
+  "page_type": "ecommerce",
+  "anti_bot": true,
+  "status": 200,
+  "error_class": null,
+  "retry_after": null,
+  "captured_headers": {
+    "X-Request-Credits": "1",
+    "X-Request-Cost": "0.001",
+    "Concurrency-Limit": "5",
+    "Concurrency-Remaining": "4"
+  },
+  "latency_ms": 4670,
+  "raw_bytes": 31242,
+  "response_sha256": "36357ef0aa7c78e45a7cb3325549dec3e6a680f6cf30e9d911aa7081e4064759",
+  "block_reason": null,
+  "success": true,
+  "markdown_chars": 31232,
+  "markdown_words": 1510,
+  "markdown_tokens": 9722
+}
